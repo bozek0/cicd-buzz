@@ -78,10 +78,6 @@ jobs:
           upload "buzz/generator.py" "/home/${PA_USER}/cicd-buzz/buzz/generator.py"
           upload "buzz/__init__.py" "/home/${PA_USER}/cicd-buzz/buzz/__init__.py"
           upload "requirements.txt" "/home/${PA_USER}/cicd-buzz/requirements.txt"
-      - name: Evaluate and set environment url
-        env:
-          PA_DOMAIN: bozek0.pythonanywhere.com
-        run: echo "Evaluated environment url: https://${PA_DOMAIN}"
       - name: Deploy to PythonAnywhere (reload web app)
         env:
           PA_USER: bozek0
